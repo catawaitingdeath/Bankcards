@@ -1,0 +1,38 @@
+server:
+  port: 8080
+
+spring:
+  liquibase:
+    enabled: true
+    change-log: classpath:db/changelog.yml
+  application:
+    name: bankcards
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bankcards
+    username: bankcards
+    password: bankcards
+  jpa:
+    show-sql: true           # Печатает SQL
+    properties:
+      hibernate:
+        format_sql: true     # Форматирует SQL
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+app:
+  jwt:
+    secret-key: MDEyMzQ1Njc4OUFCQ0RFRjAxMjM0NTY3ODlBQkNERUY=
+    expiration: 3600000
+  crypto:
+    secret-key: uLnOrYHDP4LXdh/dLr0QncggeMyCQUyTYAEjF5E/9/c=
+    iv: VZwQsu7EcJAiHW7xR62Ibg==
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql: TRACE
+
+springdoc:
+  swagger-ui:
+    path: "/swagger"
+    url: "/v3/api-docs"
+    configUrl: "/v3/api-docs/swagger-config"

@@ -1,0 +1,9 @@
+com\example\bankcards\service\UserServiceTests.class
+com\example\bankcards\service\TransferServiceTests.class
+com\example\bankcards\controller\AuthControllerTests.class
+com\example\bankcards\controller\BasicControllerTests.class
+com\example\bankcards\controller\CardControllerTests.class
+com\example\bankcards\controller\UserControllerTests.class
+com\example\bankcards\service\CardServiceTests.class
+com\example\bankcards\service\AuthServiceTests.class
+com\example\bankcards\controller\TransferControllerTests.class

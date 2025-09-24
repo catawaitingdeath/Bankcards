@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - include:
+      file: db/migration/users_and_cards-ddl.sql
+  - include:
+      file: db/migration/roles-ddl.sql
+  - include:
+      file: db/migration/roles-dml.sql
+  - include:
+      file: db/migration/transfers-ddl.sql
+  - include:
+      file: db/migration/admin-dml.sql
+
